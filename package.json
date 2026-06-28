@@ -1,0 +1,27 @@
+{
+  "name": "aio-calendar",
+  "version": "1.0.0",
+  "description": "all in one calendar",
+  "keywords": [
+    "calendar",
+    "datepicker",
+    "timepicker",
+    "date",
+    "time"
+  ],
+  "homepage": "https://github.com/mohammadFeiz/aio-calendar#readme",
+  "bugs": {
+    "url": "https://github.com/mohammadFeiz/aio-calendar/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohammadFeiz/aio-calendar.git"
+  },
+  "license": "ISC",
+  "author": "feiz.ms@gmail.com\u001b[D\u001b[D\u001b[D\u001b[D\u001b[D\u001b[D\u001b[D\u001b[D\u001b[D\u001b[D\u001b[D\u001b[D\u001b[D\u001b[D\u001b[D\u001b[D\u001b[D\u001b[D\u001b[D",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
